@@ -1,0 +1,16 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/cpp/build/
+/buildSrc/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.zip
+*.apk
+*.jks
+.lunogram-updates-json
